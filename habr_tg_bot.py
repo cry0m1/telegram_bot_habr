@@ -158,9 +158,10 @@ AUTHORS = [
     "stas_makarov",  # LLM slop
     "DmitrySozonov",  # LLM slop
     "by-sonic",  # manager
-    "LizzieSimpson", # infogypsy
-    "denis-19", # infogypsy
-    "FactChain" # LLM rewriter
+    "LizzieSimpson",  # infogypsy
+    "denis-19",  # infogypsy
+    "FactChain",  # LLM rewriter
+    "fettgesicht",  # LLM rewriter
 ]
 
 STOPWORDS = COMPANY_NAMES + HUBS + AUTHORS
